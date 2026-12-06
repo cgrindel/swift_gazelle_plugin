@@ -13,7 +13,7 @@ require (
 	github.com/creasty/defaults v1.11.0
 	github.com/deckarep/golang-set/v3 v3.0.0
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/exp v0.0.0-20261204235906-32bfc6760be1
+	golang.org/x/exp v0.0.0-20261206190424-7640f1e0f9bf
 	golang.org/x/text v0.44.0
 	gopkg.in/yaml.v3 v3.0.1
 )
